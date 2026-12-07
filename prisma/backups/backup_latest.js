@@ -3,7 +3,7 @@ import { PrismaClient } from '@prisma/client'
 const prisma = new PrismaClient()
 
 /**
- * 🗄️ BACKUP AUTOMÁTICO - 2026-12-05T03-11-17
+ * 🗄️ BACKUP AUTOMÁTICO - 2026-12-07T03-13-51
  * 
  * Este arquivo foi gerado automaticamente pelo script de backup
  * Contém todos os dados do banco no momento do backup
@@ -12,7 +12,7 @@ const prisma = new PrismaClient()
  */
 async function restoreBackup() {
   try {
-    console.log('🔄 Restaurando backup de 2026-12-05T03-11-17...')
+    console.log('🔄 Restaurando backup de 2026-12-07T03-13-51...')
     
     // Limpar dados existentes
     console.log('🗑️  Limpando dados existentes...')
@@ -23,9 +23,9 @@ async function restoreBackup() {
   {
     "id": "cmjimt8ok0000xcea9sj8p823",
     "startDate": "2025-12-25",
-    "totalDays": 365,
+    "totalDays": 366,
     "createdAt": "2025-12-23T13:39:41.493Z",
-    "updatedAt": "2026-03-25T02:54:01.665Z",
+    "updatedAt": "2026-12-07T02:29:34.543Z",
     "days": [
       {
         "dayNumber": 1,
@@ -2701,107 +2701,107 @@ async function restoreBackup() {
       },
       {
         "dayNumber": 335,
-        "isCompleted": false,
+        "isCompleted": true,
         "reflectionCharles": null,
         "reflectionWelder": null,
-        "difficulty": null,
-        "completedAt": null
+        "difficulty": "facil",
+        "completedAt": "2026-12-07"
       },
       {
         "dayNumber": 336,
-        "isCompleted": false,
+        "isCompleted": true,
         "reflectionCharles": null,
         "reflectionWelder": null,
-        "difficulty": null,
-        "completedAt": null
+        "difficulty": "facil",
+        "completedAt": "2026-12-07"
       },
       {
         "dayNumber": 337,
-        "isCompleted": false,
+        "isCompleted": true,
         "reflectionCharles": null,
         "reflectionWelder": null,
-        "difficulty": null,
-        "completedAt": null
+        "difficulty": "facil",
+        "completedAt": "2026-12-07"
       },
       {
         "dayNumber": 338,
-        "isCompleted": false,
+        "isCompleted": true,
         "reflectionCharles": null,
         "reflectionWelder": null,
-        "difficulty": null,
-        "completedAt": null
+        "difficulty": "facil",
+        "completedAt": "2026-12-07"
       },
       {
         "dayNumber": 339,
-        "isCompleted": false,
+        "isCompleted": true,
         "reflectionCharles": null,
         "reflectionWelder": null,
-        "difficulty": null,
-        "completedAt": null
+        "difficulty": "facil",
+        "completedAt": "2026-12-07"
       },
       {
         "dayNumber": 340,
-        "isCompleted": false,
-        "reflectionCharles": null,
-        "reflectionWelder": null,
-        "difficulty": null,
-        "completedAt": null
+        "isCompleted": true,
+        "reflectionCharles": "Tá, se eu pudesse voltar nesse primeiro dia, eu primeiramente falaria pra esse Charles, pra esse Welder, acreditarem que ia dar certo. Que a gente não ia saber como isso ia dar certo, nem o quão difícil ou fácil seria, mas que daria certo de alguma forma.\n\nE, olhando pra trás, pra esse primeiro dia, eu olharia pra ele e falaria também: \"Só seja responsável pelo seu dinheiro, pelas suas atitudes.\" Eu acho que o que fez a gente desbloquear essa facilidade, entre aspas, de estar conseguindo é justamente essa autorresponsabilidade que a gente colocou na nossa cabeça, na nossa vida.\n\nÉ o que a gente fala pra esses amigos que a gente tem, né? A gente tem que parar de colocar na conta do outro as nossas frustrações ou as nossas conquistas. Isso depende da gente. Se vai chegar alguma frustração, algum acontecimento ruim que pode atrapalhar a nossa jornada, seja na luta contra o vício ou em qualquer outra coisa, a responsabilidade pelas nossas decisões é nossa, nunca é do outro.\n\nO outro é capaz de fazer na nossa vida aquilo que a gente permite. E a gente permitia que o outro entrasse na nossa vida, fizesse a bagunça, e aí a gente terceirizava a responsabilidade. E isso fazia a gente jogar. A gente já falou isso várias vezes.\n\nEntão eu diria pra esse Charles olhar pra si mesmo e lembrar de quem é o responsável pela vida dele. Quem tá aqui todos os dias? Quem vai colher os frutos, bons ou ruins, das suas escolhas? E só restava eu. Nem você restava, né? Porque, por mais que você tivesse e tenha uma grande influência sobre mim, eu sou responsável pelos meus atos e você é responsável pelos seus.\n\nEntão, pra mim, é isso. Eu acho que o sucesso da nossa jornada, de a gente estar no dia 340, é justamente esse olhar pra dentro de si e saber que você é a única pessoa que tá tomando as suas decisões. Sejam elas influenciadas por outras pessoas, por acontecimentos externos ou não, quem toma a decisão é você.\n\nEntão eu olharia pra esse Charles e só pediria isso. E, olhando agora, do dia 340, eu percebo que consegui, que a gente conseguiu olhar pra nós mesmos e entender que o sucesso da nossa vitória, dessa luta contra o vício, só dependia e continua dependendo da gente.\n\nEu tô muito feliz que a gente conseguiu enxergar isso, internalizar e colocar na prática, porque realmente foi o que fez a gente chegar até aqui.\n\nE o orgulho que eu tenho desse Charles, independentemente da vitória do dia 340, é olhar pra ele e lembrar também de você, da gente tentando, da gente não ter desistido.\n\nEu sou uma pessoa que elogia muito a resiliência da Ana Paula, porque eu acho que, independentemente da vida dela hoje, ela é uma pessoa forte. Ela passou por muita coisa e ainda tá de pé. E agora eu me incluo nesse rol aí. Eu acho que a gente tá nesse rol de pessoas.\n\nEu não achava que era tão resiliente, mas hoje eu tenho certeza disso. Eu sou uma pessoa muito resiliente, que enfrenta batalhas, enfrenta problemas e não desiste. A gente pode estar fraco, pode ter dias difíceis, de choro, de melancolia, de muito prejuízo, financeiro ou não, mas a gente nunca desistiu. Se a gente tá aqui, é porque a gente não desistiu.\n\nE quantas vezes a gente tentou e falhou, né? Quantas vezes a gente tentou, chorou, não conseguiu e tentou de novo? E foi reinventando a roda, aliás, foi se reinventando. Seja com estratégias, seja com objetivos, seja lá com o que for, a gente se reinventou.\n\nE eu tenho orgulho desse Charles, desse Welder, lá no dia um dessa nova jornada e das outras também. Mas, falando especificamente dessa, eu tenho orgulho desses dois, desse Charles e desse Welder que não desistiram, que tentaram de novo e que, dessa vez, fizeram um pacto muito forte, aliado a essa autorresponsabilidade.\n\nEntão eu agradeço a Deus pela força, agradeço às pessoas, à sua mãe, à Ana Paula, que, de alguma forma, deram alguma força pra gente. Mas o orgulho e a responsabilidade por essas vitórias são nossos, só nossos.\n\nIndependentemente de quem for, do que for, é aquilo que a gente falou hoje, né? Foi a gente que passou por tudo isso, foi a gente que tinha a chave pra resolver. Ninguém ia resolver por nós. Ninguém entende completamente a nossa dor, ninguém sabe exatamente o que a gente sentiu. E eu também não vou entender completamente a dor do outro. É muito difícil entender a dor que o outro tá passando da mesma forma que ele tá sentindo. E com a nossa dor também é assim.\n\nEntão acho que é olhar pra dentro e entender que a gente é capaz. E hoje eu tenho certeza disso.\n\nEu tenho muito orgulho das pessoas que a gente se tornou.",
+        "reflectionWelder": "Eu falaria que nós estamos conseguindo e que ele não precisaria ter tanto medo de ter uma recaída, igual ele tinha no primeiro dia. Por mais que esse medo, às vezes, tenha ajudado ele a conseguir chegar ao dia 340, eu falaria pra ele que ele é muito mais forte do que imagina. Que, da mesma forma que ele entrou no vício, ele ia conseguir sair. Que ele ia provar pra si mesmo e pras pessoas que mais ama que conseguiria sair do jogo e seguir a vida dele normalmente. Que aquilo foi apenas um episódio da vida dele e que não ia defini-lo pelo resto da vida. Que ele não ia voltar a ser um viciado, que isso fez parte do passado dele, mas que realmente ficou no passado e que ele consegue escrever uma nova história.\n\nE as responsabilidades que eu entregaria pra ele seriam as mesmas que fui entregando com o tempo: a capacidade de voltar a lidar com dinheiro, de respeitar o dinheiro, de saber pra que o dinheiro pode ser usado de forma boa na nossa vida e de acreditar que ele consegue.\n\nEu acredito que, sem ter passado pelo jogo, talvez eu não tivesse criado coragem pra construir a casa. Essa experiência também tirou muito do medo que eu tinha na minha relação com o dinheiro. Eu tinha muito medo. Na minha cabeça, eu tinha que chegar a um determinado lugar, a um patamar, ter uma quantidade X de dinheiro pra que eu conseguisse construir, ou ter o dinheiro todo. Sei lá, nem lembro o que passava na minha cabeça.\n\nEntão, hoje, eu não tenho mais esse medo todo. Ao longo desse período, da primeira jornada e dessa, eu fui desbloqueando esses medos, fui deixando de ter tanto medo da vida, do dinheiro, desse processo, e fui acreditando que daria conta das responsabilidades que chegassem até mim, que conseguiria fazer o que fosse preciso, igual eu sempre consegui.\n\nQuando a gente estava nas primeiras jornadas, ainda tentando sair de tudo isso, a gente tava com muito medo de tudo. Medo do dinheiro, medo da vida, medo por causa de todo o desrespeito que a gente teve. E eu fui me entregando essas responsabilidades na primeira jornada e fui aprimorando isso cada vez mais nessa. Nessa, mais ainda, porque fui dando passos maiores e Deus foi me abençoando cada vez mais, nos abençoando.\n\nEntão, acredito que tudo foi feito na medida certa. As jornadas que a gente fez, principalmente essa jornada, em que eu acredito que a gente não errou em nada. Com as conquistas que a gente foi tendo, vendo a cada dia que a gente tava vencendo, automaticamente a gente ia assumindo mais responsabilidades e percebendo que conseguia. E aí a gente dava mais um passinho, ia adquirindo mais responsabilidade, deixando de ter medo de ter dinheiro, de ter um dinheiro livre, sem precisar deixar tudo trancado. Isso tudo, pra mim, é uma grande conquista.\n\nE, olhando lá pro começo dessa jornada, eu falaria pra mim mesmo que a gente ia sentir muito orgulho de chegar a esse dia. Que todas as responsabilidades que foram entregues, até nos momentos mais difíceis, a gente ia conseguir cumprir, assim como a gente está cumprindo e vai continuar cumprindo.",
+        "difficulty": "facil",
+        "completedAt": "2026-12-07"
       },
       {
         "dayNumber": 341,
-        "isCompleted": false,
+        "isCompleted": true,
         "reflectionCharles": null,
         "reflectionWelder": null,
-        "difficulty": null,
-        "completedAt": null
+        "difficulty": "facil",
+        "completedAt": "2026-12-07"
       },
       {
         "dayNumber": 342,
-        "isCompleted": false,
+        "isCompleted": true,
         "reflectionCharles": null,
         "reflectionWelder": null,
-        "difficulty": null,
-        "completedAt": null
+        "difficulty": "facil",
+        "completedAt": "2026-12-07"
       },
       {
         "dayNumber": 343,
-        "isCompleted": false,
+        "isCompleted": true,
         "reflectionCharles": null,
         "reflectionWelder": null,
-        "difficulty": null,
-        "completedAt": null
+        "difficulty": "facil",
+        "completedAt": "2026-12-07"
       },
       {
         "dayNumber": 344,
-        "isCompleted": false,
+        "isCompleted": true,
         "reflectionCharles": null,
         "reflectionWelder": null,
-        "difficulty": null,
-        "completedAt": null
+        "difficulty": "facil",
+        "completedAt": "2026-12-07"
       },
       {
         "dayNumber": 345,
-        "isCompleted": false,
+        "isCompleted": true,
         "reflectionCharles": null,
         "reflectionWelder": null,
-        "difficulty": null,
-        "completedAt": null
+        "difficulty": "facil",
+        "completedAt": "2026-12-07"
       },
       {
         "dayNumber": 346,
-        "isCompleted": false,
+        "isCompleted": true,
         "reflectionCharles": null,
         "reflectionWelder": null,
-        "difficulty": null,
-        "completedAt": null
+        "difficulty": "facil",
+        "completedAt": "2026-12-07"
       },
       {
         "dayNumber": 347,
-        "isCompleted": false,
+        "isCompleted": true,
         "reflectionCharles": null,
         "reflectionWelder": null,
-        "difficulty": null,
-        "completedAt": null
+        "difficulty": "facil",
+        "completedAt": "2026-12-07"
       },
       {
         "dayNumber": 348,
@@ -2941,6 +2941,14 @@ async function restoreBackup() {
       },
       {
         "dayNumber": 365,
+        "isCompleted": false,
+        "reflectionCharles": null,
+        "reflectionWelder": null,
+        "difficulty": null,
+        "completedAt": null
+      },
+      {
+        "dayNumber": 366,
         "isCompleted": false,
         "reflectionCharles": null,
         "reflectionWelder": null,
