@@ -4,7 +4,7 @@ import { useState, useEffect, useCallback, useMemo } from "react";
 import Header from "./Header.jsx";
 import ReflectionModal from "./ReflectionModal.jsx";
 import ProgressTabs from "./ProgressTabs.jsx";
-import { parseYmdLocal, toYmd } from "../utils/date.js";
+import { parseYmdLocal, toYmd, getAnniversaryTotalDays } from "../utils/date.js";
 import { useAuth } from "../contexts/AuthContext.js";
 
 export default function JourneyBoard() {
@@ -30,19 +30,20 @@ export default function JourneyBoard() {
       if (data.journey) {
         let { startDate, totalDays, days } = data.journey;
 
-        // Se a jornada tem menos de 365 dias, estender automaticamente
-        if (totalDays < 365) {
-          console.log(`Estendendo jornada de ${totalDays} para 365 dias...`);
+        // Estender automaticamente até o aniversário de um ano (inclusive)
+        const anniversaryTotalDays = getAnniversaryTotalDays(startDate);
+        if (totalDays < anniversaryTotalDays) {
+          console.log(`Estendendo jornada de ${totalDays} para ${anniversaryTotalDays} dias...`);
           const extendResponse = await fetch("/api/journey", {
             method: "PATCH",
             headers: { "Content-Type": "application/json" },
-            body: JSON.stringify({ newTotalDays: 365 }),
+            body: JSON.stringify({ newTotalDays: anniversaryTotalDays }),
           });
           if (extendResponse.ok) {
             const extendData = await extendResponse.json();
             totalDays = extendData.journey.totalDays;
             days = extendData.journey.days;
-            console.log("Jornada estendida com sucesso para 365 dias.");
+            console.log(`Jornada estendida com sucesso para ${anniversaryTotalDays} dias.`);
           }
         }
 

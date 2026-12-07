@@ -1,5 +1,6 @@
 import { NextResponse } from 'next/server'
 import { prisma } from '@/lib/prisma'
+import { getAnniversaryTotalDays } from '@/app/utils/date'
 
 // GET - Buscar jornada ativa
 export async function GET() {
@@ -25,14 +26,16 @@ export async function PATCH(request) {
   try {
     const { newTotalDays } = await request.json();
 
-    if (!Number.isInteger(newTotalDays) || newTotalDays <= 0 || newTotalDays > 365) {
-      return NextResponse.json({ error: 'Número de dias inválido. Use um valor entre 1 e 365.' }, { status: 400 });
-    }
-
     const journey = await prisma.journey.findFirst({ orderBy: { createdAt: 'desc' } });
 
     if (!journey) {
       return NextResponse.json({ error: 'Nenhuma jornada encontrada.' }, { status: 404 });
+    }
+
+    // Limite: o dia do aniversário de um ano (inclusive)
+    const maxDays = getAnniversaryTotalDays(journey.startDate);
+    if (!Number.isInteger(newTotalDays) || newTotalDays <= 0 || newTotalDays > maxDays) {
+      return NextResponse.json({ error: `Número de dias inválido. Use um valor entre 1 e ${maxDays}.` }, { status: 400 });
     }
 
     if (newTotalDays <= journey.totalDays) {

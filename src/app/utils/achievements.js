@@ -56,8 +56,9 @@ export const generateAchievements = (totalDays) => {
     achievements.push({ days: 330, title: "11 Meses", icon: "🔮", description: "Quase um ano completo — inacreditável!" });
   }
 
+  // O ano fecha no último dia da jornada (aniversário), não no dia 365
   if (totalDays >= 365) {
-    achievements.push({ days: 365, title: "Um Ano Completo", icon: "👑🌟", description: "365 dias — um ano inteiro de liberdade!" });
+    achievements.push({ days: totalDays, title: "Um Ano Completo", icon: "👑🌟", description: `${totalDays} dias — um ano inteiro de liberdade!` });
   }
 
   // Marco da metade da jornada (só adicionar se não existe já um achievement para este dia)
@@ -71,13 +72,15 @@ export const generateAchievements = (totalDays) => {
     });
   }
 
-  // Marco final
-  achievements.push({ 
-    days: totalDays, 
-    title: "Jornada Completa", 
-    icon: "👑", 
-    description: `PARABÉNS! Você completou os ${totalDays} dias!` 
-  });
+  // Marco final (em jornadas de um ano, "Um Ano Completo" já ocupa este dia)
+  if (!achievements.some(a => a.days === totalDays)) {
+    achievements.push({
+      days: totalDays,
+      title: "Jornada Completa",
+      icon: "👑",
+      description: `PARABÉNS! Você completou os ${totalDays} dias!`
+    });
+  }
 
   return achievements.sort((a, b) => a.days - b.days);
 };

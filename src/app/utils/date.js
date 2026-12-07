@@ -43,6 +43,17 @@ export function addDaysYmd(ymd, days) {
   return toYmd(date);
 }
 
+/**
+ * Total de dias da jornada até o aniversário de um ano, inclusive.
+ * Ex.: início 2025-12-25 → dia 366 cai em 2026-12-25 (366 dias, ou 367 se houver 29/02 no meio).
+ */
+export function getAnniversaryTotalDays(startYmd) {
+  const start = parseYmdLocal(startYmd);
+  const anniversary = new Date(start.getFullYear() + 1, start.getMonth(), start.getDate());
+  // Math.round neutraliza a diferença de 1h do horário de verão
+  return Math.round((anniversary - start) / (1000 * 60 * 60 * 24)) + 1;
+}
+
 export function normalizeToYmd(input) {
   if (input instanceof Date) return toYmd(input);
   if (typeof input === 'string') {

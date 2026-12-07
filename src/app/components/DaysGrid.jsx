@@ -2,23 +2,36 @@ import { parseYmdLocal, getWeekdayPtBR } from "@/app/utils/date";
 import { useEffect, useRef, useState } from "react";
 import { useAuth } from "../contexts/AuthContext";
 
-const FIRST_WINDOW_START = 90;
-const FIRST_WINDOW_END = 180;
-const WINDOW_SIZE = 90;
+const MONTHS_PTBR = [
+  "Janeiro", "Fevereiro", "Março", "Abril", "Maio", "Junho",
+  "Julho", "Agosto", "Setembro", "Outubro", "Novembro", "Dezembro",
+];
 
-function getVisibleWindow(lastCompletedDay, totalDays) {
-  const isFirstWindow = lastCompletedDay < FIRST_WINDOW_END;
-  const completedDaysAfterFirstWindow = lastCompletedDay - FIRST_WINDOW_END;
-  const calculatedStart = isFirstWindow
-    ? FIRST_WINDOW_START
-    : FIRST_WINDOW_END + 1 + Math.floor(completedDaysAfterFirstWindow / WINDOW_SIZE) * WINDOW_SIZE;
-  const start = Math.min(calculatedStart, totalDays);
-  const end = Math.min(
-    totalDays,
-    isFirstWindow ? FIRST_WINDOW_END : start + WINDOW_SIZE - 1
+const MS_PER_DAY = 1000 * 60 * 60 * 24;
+
+// Número do dia da jornada (1 = data de início) para uma data local
+function dayNumberOf(baseDate, date) {
+  return Math.round((date - baseDate) / MS_PER_DAY) + 1;
+}
+
+// Janela visível: o mês civil da data de referência, recortado ao período da jornada.
+function getVisibleMonth(baseDate, totalDays, referenceDate) {
+  if (!baseDate) return { start: 1, end: totalDays, label: null };
+
+  const lastDate = new Date(baseDate);
+  lastDate.setDate(baseDate.getDate() + totalDays - 1);
+
+  const ref = new Date(
+    Math.min(Math.max(referenceDate.getTime(), baseDate.getTime()), lastDate.getTime())
   );
+  const monthStart = new Date(ref.getFullYear(), ref.getMonth(), 1);
+  const monthEnd = new Date(ref.getFullYear(), ref.getMonth() + 1, 0);
 
-  return { start, end };
+  return {
+    start: Math.max(1, dayNumberOf(baseDate, monthStart)),
+    end: Math.min(totalDays, dayNumberOf(baseDate, monthEnd)),
+    label: `${MONTHS_PTBR[ref.getMonth()]} de ${ref.getFullYear()}`,
+  };
 }
 
 export default function DaysGrid({
@@ -48,17 +61,6 @@ export default function DaysGrid({
     return (d.isCompleted || d.isComplete) ? Math.max(max, d.dayNumber || d.id) : max;
   }, 0);
 
-  // Janela fixa: 90-180; ao concluir 180, avança em blocos de 90 dias.
-  const { start: windowStart, end: windowEnd } = getVisibleWindow(
-    lastCompletedDay,
-    totalDays
-  );
-
-  const visibleDays = days.filter(d => {
-    const num = d.dayNumber || d.id;
-    return num >= windowStart && num <= windowEnd;
-  });
-
   const getDayDate = (dayIndex) => {
     if (!startDate) return null;
 
@@ -80,6 +82,21 @@ export default function DaysGrid({
     resultDate.setDate(baseDate.getDate() + dayIndex - 1);
     return resultDate;
   };
+
+  // Mostra só o mês corrente. Antes de `today` existir (hidratação),
+  // usa o dia seguinte ao último concluído como referência.
+  const referenceDate =
+    today || getDayDate(Math.min(lastCompletedDay + 1, totalDays)) || new Date();
+  const { start: windowStart, end: windowEnd, label: monthLabel } = getVisibleMonth(
+    getDayDate(1),
+    totalDays,
+    referenceDate
+  );
+
+  const visibleDays = days.filter(d => {
+    const num = d.dayNumber || d.id;
+    return num >= windowStart && num <= windowEnd;
+  });
 
   const getCardClasses = (isCompleted, isFutureDay, isToday) => {
     const base =
@@ -132,10 +149,15 @@ export default function DaysGrid({
     <div className="relative">
       {/* Título da seção */}
       <div className="mb-8 text-center">
-        <h2 className="text-3xl font-black text-white mb-2">
-          Dias {windowStart} a {windowEnd}{" "}
-          <span className="text-gray-400 text-xl font-medium">/ {totalDays}</span>
+        <h2 className="text-3xl font-black text-white mb-1">
+          {monthLabel || `Dias ${windowStart} a ${windowEnd}`}
         </h2>
+        {monthLabel && (
+          <p className="text-gray-400 text-lg font-medium mb-2">
+            Dias {windowStart} a {windowEnd}{" "}
+            <span className="text-gray-500">/ {totalDays}</span>
+          </p>
+        )}
         <p className="text-gray-300 mb-6">
           {windowStart <= 180
             ? "Registre cada dia vencido e sua reflexão."

@@ -183,7 +183,7 @@ export const reflectionThemes = {
     179: "Como posso transformar a autoavaliação em alavanca de crescimento, não de culpa?",
     180: "6 meses de jornada — que promessa firme eu faço a mim para os próximos 6 meses?",
 
-    // Fase 3 — Marcos de aprofundamento (dias 190–365)
+    // Fase 3 — Marcos de aprofundamento (dias 190–366, o aniversário de um ano)
     190: "Depois de 190 dias, que verdade sobre mim eu não posso mais fingir que não sei?",
     200: "200 dias de liberdade — que prova concreta eu tenho de que minha vida real vale mais que qualquer fuga?",
     210: "Que parte de mim ainda tenta negociar com o passado, e como eu escolho encerrar essa conversa hoje?",
@@ -202,5 +202,6 @@ export const reflectionThemes = {
     340: "Se eu pudesse olhar meu eu do primeiro dia nos olhos, que orgulho e que responsabilidade eu entregaria a ele?",
     350: "Que compromisso precisa ser inegociável para que minha liberdade continue depois desta jornada?",
     360: "360 dias — quem eu sou agora quando ninguém está vendo e nenhuma recompensa imediata aparece?",
-    365: "365 dias de jornada — que pacto de vida eu faço comigo para continuar livre, grato e inteiro?"
+    365: "365 dias de jornada — que pacto de vida eu faço comigo para continuar livre, grato e inteiro?",
+    366: "Um ano completo — exatamente um ano depois do primeiro dia, a quem e a quê eu sou grato por ter chegado até aqui, e como eu celebro essa vitória sem esquecer o caminho?"
 };
