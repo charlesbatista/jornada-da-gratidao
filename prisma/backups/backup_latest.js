@@ -3,7 +3,7 @@ import { PrismaClient } from '@prisma/client'
 const prisma = new PrismaClient()
 
 /**
- * 🗄️ BACKUP AUTOMÁTICO - 2026-12-15T03-14-49
+ * 🗄️ BACKUP AUTOMÁTICO - 2026-12-17T03-10-50
  * 
  * Este arquivo foi gerado automaticamente pelo script de backup
  * Contém todos os dados do banco no momento do backup
@@ -12,7 +12,7 @@ const prisma = new PrismaClient()
  */
 async function restoreBackup() {
   try {
-    console.log('🔄 Restaurando backup de 2026-12-15T03-14-49...')
+    console.log('🔄 Restaurando backup de 2026-12-17T03-10-50...')
     
     // Limpar dados existentes
     console.log('🗑️  Limpando dados existentes...')
