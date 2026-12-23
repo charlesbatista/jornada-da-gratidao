@@ -3,7 +3,7 @@ import { PrismaClient } from '@prisma/client'
 const prisma = new PrismaClient()
 
 /**
- * 🗄️ BACKUP AUTOMÁTICO - 2026-12-21T03-12-28
+ * 🗄️ BACKUP AUTOMÁTICO - 2026-12-23T03-11-12
  * 
  * Este arquivo foi gerado automaticamente pelo script de backup
  * Contém todos os dados do banco no momento do backup
@@ -12,7 +12,7 @@ const prisma = new PrismaClient()
  */
 async function restoreBackup() {
   try {
-    console.log('🔄 Restaurando backup de 2026-12-21T03-12-28...')
+    console.log('🔄 Restaurando backup de 2026-12-23T03-11-12...')
     
     // Limpar dados existentes
     console.log('🗑️  Limpando dados existentes...')
@@ -2822,10 +2822,10 @@ async function restoreBackup() {
       {
         "dayNumber": 350,
         "isCompleted": true,
-        "reflectionCharles": null,
-        "reflectionWelder": null,
+        "reflectionCharles": "Eu acho que o principal compromisso que é inegociável pra mim hoje é justamente o que a gente falou ontem, que é não terceirizar as minhas responsabilidades, a minha felicidade ou qualquer outra coisa, colocando isso nas mãos de outra pessoa. Então, pra mim, a única forma que eu acredito que a gente tenha encontrado pra conseguir vencer e que não vai me levar de volta pra um buraco, pra uma possível recaída, é justamente isso.\n\nÉ saber que o externo não pode me atingir dessa forma, que eu não posso deixar uma pessoa fazer o que quiser comigo e, no dia seguinte, usar isso como desculpa. Porque a gente vai ter problemas e, se voltar a pensar dessa forma, pode usar novamente o jogo como uma válvula de escape.\n\nEntão, pra mim, é inegociável que a gente continue mantendo isso, porque eu tenho certeza de que, se em algum momento a gente voltar a pensar assim, a gente vai enfraquecer a nossa mente. A gente vai começar a abrir mão de tudo, a pensar: “Que se foda tudo, a vida é uma bosta.” E aí eu tenho a sensação de que a gente vai relativizar a nossa vitória, as nossas vitórias, e que, por algum motivo, a gente possa voltar a jogar.\n\nNão tô dizendo que é uma certeza. Se eu falei certeza, eu retiro o que disse. Mas é uma coisa com a qual eu não quero nem brincar, não quero nem testar se isso vai acontecer ou não.\n\nPorque, realmente, o jogo pra mim perdeu a graça. O online, né? O físico eu já não sei, porque tem uma diferença de você estar lá, naquele ambiente. Então, pra que nenhum cassino físico, independentemente de onde a gente viajar, represente uma ameaça pra mim, eu quero manter isso.\n\nEntão, pra mim, esse é o meu maior compromisso. É o que você fala, né? Eu sou a única pessoa de quem eu dependo pra tudo isso. Eu vou ser a pessoa com quem eu conto. O resto é o resto.\n\nE isso tem funcionado demais. É isso.",
+        "reflectionWelder": "Pra mim, o compromisso inegociável é continuar lidando com o vício, com o jogo, de uma maneira séria. Eu acho que isso foi um divisor de águas pra gente, pra conseguir realmente lidar com isso todos os dias. A gente nunca mais brincou com isso. Tem praticamente um ano que a gente não brinca com isso. A gente já não tava brincando antes, mas foi uma decisão muito forte e, por trás dessa decisão, teve muita firmeza nossa também, de, pela primeira vez, a gente realmente segurar a mão um do outro.\n\nDurante esse ano, ninguém ameaçou um ao outro: \"Ah, eu vou jogar\", \"Ah, eu vou voltar a jogar\", não sei o quê. Pode ter passado pela sua cabeça, passou pela minha também, mas a gente não deixou que essas palavras saíssem da nossa boca.\n\nE eu acho que isso, pra mim, é inegociável hoje. A gente continuar firme, continuar lidando com o assunto de uma maneira muito séria, fazer com que todos os dias a gente lembre que venceu mais um dia e que precisa vencer mais um e continuar vencendo. Eu não acho que é um problema que já tá vencido, eu acho que é um problema que a gente tá vencendo.\n\nE, assim como eu tomo remédio pra tireoide todos os dias, isso, sobre o jogo, é um remédio que eu tomo mentalmente todos os dias. De lembrar o quanto aquilo me fez mal, de lembrar o quanto a vida tá boa hoje, o quanto a gente tá construindo. Mesmo com os grandes problemas que a gente tem hoje, a gente tá com a cabeça melhor pra lidar com esses problemas e resolvê-los. Talvez, antes, a gente estivesse só mergulhando na desgraça, e os problemas chegariam e a gente estaria numa depressão profunda. Então, hoje, eu vejo que a gente tem uma cabeça muito melhor pra tratar qualquer conflito.\n\nO jogo levou a gente pro fundo do poço, mas, ao mesmo tempo, a resiliência que a gente teve que ter pra aprender, pra levantar todos os dias, fez com que a gente se valorizasse mais, reconhecesse nosso valor e conseguisse olhar pra frente de uma maneira positiva. Mesmo diante de um cenário de muita dor, de muita destruição, de muito choro, a gente conseguiu olhar pra frente e hoje tá num lugar muito bom de novo, talvez até melhor do que antes.\n\nEntão, hoje, eu só tenho mesmo a agradecer e realmente continuar firme, não negociar a minha liberdade por um momento de prazer temporário, de um jogo, de uma aposta, que eu já nem sinto prazer mais. Eu nem cogito mais abrir um site. Na verdade, eu sinto repulsa disso, sinto nojo de ver alguém jogando, de, sei lá, até da Mega-Sena, desses prêmios grandes, dessas apostas que não necessariamente configuram um vício.\n\nSabe quando você fala: \"Cara, não existe atalho. A gente vai ter que correr atrás, a gente vai ter que batalhar, vai ter que ser um dia após o outro, vai ter que ser um ano, se for preciso, dois.\" As coisas boas na nossa vida demandam tempo. Qualquer coisa boa na vida demanda tempo. Um bom relacionamento demanda tempo, a construção de uma casa boa demanda tempo.\n\nEntão, não existe atalho pras coisas boas na vida. E a gente aprendeu isso. É uma coisa que eu acho que a gente também não pode negociar: querer buscar algum atalho, alguma facilidade ali. Porque pode até acontecer, mas a gente vai cair na mesma ilusão de sempre, de achar que isso vai acontecer sempre.\n\nEntão eu prefiro caminhar com os meus dois pés, ao lado de você, e que a gente siga em frente, vivendo um dia após o outro, com orgulho, e não com vergonha ou com o sentimento de que foi fácil, porque não tá sendo.",
         "difficulty": "facil",
-        "completedAt": "2026-12-10"
+        "completedAt": "2026-12-22"
       },
       {
         "dayNumber": 351,
@@ -2893,43 +2893,43 @@ async function restoreBackup() {
       },
       {
         "dayNumber": 359,
-        "isCompleted": false,
+        "isCompleted": true,
         "reflectionCharles": null,
         "reflectionWelder": null,
-        "difficulty": null,
-        "completedAt": null
+        "difficulty": "facil",
+        "completedAt": "2026-12-22"
       },
       {
         "dayNumber": 360,
-        "isCompleted": false,
+        "isCompleted": true,
         "reflectionCharles": null,
-        "reflectionWelder": null,
-        "difficulty": null,
-        "completedAt": null
+        "reflectionWelder": "360 dias. 360 dias é muito tempo. Eu não imaginei que a gente chegaria até aqui. Eu sempre acreditei, desde o começo, que a gente cumpriria o ano e seguiria adiante, mas hoje ver esse número e lembrar que parece que tem pouco tempo que a gente tava aqui, nessa mesma posição, decidindo não apostar mais, chega até a ser engraçado.\n\nE hoje, assim como eu disse na jornada anterior, eu sou uma pessoa que acredita que a gente só vai colher aquilo que realmente plantar. Não tem como a gente ter uma grande recompensa, uma grande vitória, de algo que a gente não plantou, simplesmente por fruto da sorte.\n\nEntão, hoje, eu sou uma pessoa que acredita em mim mesmo, acredito em você e sei o quanto a gente tem poder e potencial pra conseguir tudo que quiser, através do nosso trabalho, da nossa competência, de tudo que a gente se propõe a fazer de verdade. Porque, durante esse tempo, a gente esqueceu quem era. Você não sabia mais que era um profissional foda, eu achava que não sabia mais fazer nada. Principalmente no meu segmento, que é algo tão volátil, às vezes tá bem, às vezes tá mal. Então eu achava que tava fadado a, sei lá, ter que voltar a trabalhar, voltar a andar de ônibus.\n\nEntão é muito bom ver que hoje eu sei quem eu sou de novo, sei do meu potencial, você também sabe do seu, e que ninguém precisa tá vendo isso ou me dando alguma recompensa imediata pra que eu sinta isso. Porque é algo que tá dentro de mim, é algo que já existia, mas que foi resgatado.\n\nEu não espero mais nada de graça das pessoas. Hoje eu acho que nós somos pessoas muito mais polidas, até em questão de confiança, de expectativa, de valorizar mais a nossa vontade do que antes. Lógico que existe um trabalho muito forte por trás disso também, seja o meu trabalho individual com a terapia ou, querendo ou não, a sua terapia, que também me ajuda.\n\nHoje nós somos pessoas que não precisam de nenhum alívio imediato pra se satisfazer. Nós somos pessoas que sabem o que querem. A gente traça planos, traça metas, define datas e voltamos a ser pessoas melhores, melhores do que a gente já era. E acredito que isso tenha sido fruto tanto da nossa competência de reconhecer os nossos erros, de deixá-los no passado e seguir adiante, quanto de ter firmado o nosso compromisso de fazer as jornadas, primeiro todos os dias, depois de 10 em 10 dias.\n\nE eu acredito que não teria funcionado sem as jornadas. Isso aqui realmente é algo que funciona. A gente criou um Jogadores Anônimos dentro de casa, porque é isso que as pessoas fazem lá. E realmente funciona. Eu duvidava muito que isso funcionasse.\n\nFoi uma chave muito importante que a gente virou, de verbalizar, de jogar pro universo as coisas que a gente queria falar, de falar todos os dias que a gente não queria aquilo. E, por mais que no começo fosse algo um pouco forçado, de a gente ter que falar, a gente foi moldando essa personalidade, essas pessoas que a gente é hoje, pra que a gente não dependesse mais das nossas versões anteriores.\n\nÉ isso. Ninguém precisa fazer nada por mim, me oferecer uma recompensa imediata. Hoje nós sabemos exatamente as pessoas que somos e as pessoas que queremos ser. E eu acho que esse é o principal: a gente tá sempre em constante melhoria.\n\nNós não somos pessoas que chegaram a um lugar e pensaram: \"Nossa, não preciso mudar mais, tô no meu ápice aqui.\" Não. A gente sabe que tá num lugar, mas que ainda tem muito espaço pra melhorar, muita coisa pra aprender. E estamos preparados pra isso hoje, muito mais preparados do que antes.",
+        "difficulty": "facil",
+        "completedAt": "2026-12-22"
       },
       {
         "dayNumber": 361,
-        "isCompleted": false,
+        "isCompleted": true,
         "reflectionCharles": null,
         "reflectionWelder": null,
-        "difficulty": null,
-        "completedAt": null
+        "difficulty": "facil",
+        "completedAt": "2026-12-22"
       },
       {
         "dayNumber": 362,
-        "isCompleted": false,
+        "isCompleted": true,
         "reflectionCharles": null,
         "reflectionWelder": null,
-        "difficulty": null,
-        "completedAt": null
+        "difficulty": "facil",
+        "completedAt": "2026-12-22"
       },
       {
         "dayNumber": 363,
-        "isCompleted": false,
+        "isCompleted": true,
         "reflectionCharles": null,
         "reflectionWelder": null,
-        "difficulty": null,
-        "completedAt": null
+        "difficulty": "facil",
+        "completedAt": "2026-12-22"
       },
       {
         "dayNumber": 364,
