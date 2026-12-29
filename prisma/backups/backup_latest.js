@@ -3,7 +3,7 @@ import { PrismaClient } from '@prisma/client'
 const prisma = new PrismaClient()
 
 /**
- * 🗄️ BACKUP AUTOMÁTICO - 2026-12-27T03-11-31
+ * 🗄️ BACKUP AUTOMÁTICO - 2026-12-29T03-15-01
  * 
  * Este arquivo foi gerado automaticamente pelo script de backup
  * Contém todos os dados do banco no momento do backup
@@ -12,7 +12,7 @@ const prisma = new PrismaClient()
  */
 async function restoreBackup() {
   try {
-    console.log('🔄 Restaurando backup de 2026-12-27T03-11-31...')
+    console.log('🔄 Restaurando backup de 2026-12-29T03-15-01...')
     
     // Limpar dados existentes
     console.log('🗑️  Limpando dados existentes...')
@@ -2157,27 +2157,27 @@ async function restoreBackup() {
       },
       {
         "dayNumber": 267,
-        "isCompleted": false,
+        "isCompleted": true,
         "reflectionCharles": null,
         "reflectionWelder": null,
-        "difficulty": null,
-        "completedAt": null
+        "difficulty": "facil",
+        "completedAt": "2026-12-28"
       },
       {
         "dayNumber": 268,
-        "isCompleted": false,
+        "isCompleted": true,
         "reflectionCharles": null,
         "reflectionWelder": null,
-        "difficulty": null,
-        "completedAt": null
+        "difficulty": "facil",
+        "completedAt": "2026-12-28"
       },
       {
         "dayNumber": 269,
-        "isCompleted": false,
+        "isCompleted": true,
         "reflectionCharles": null,
         "reflectionWelder": null,
-        "difficulty": null,
-        "completedAt": null
+        "difficulty": "facil",
+        "completedAt": "2026-12-28"
       },
       {
         "dayNumber": 270,
@@ -2933,27 +2933,27 @@ async function restoreBackup() {
       },
       {
         "dayNumber": 364,
-        "isCompleted": false,
+        "isCompleted": true,
         "reflectionCharles": null,
         "reflectionWelder": null,
-        "difficulty": null,
-        "completedAt": null
+        "difficulty": "facil",
+        "completedAt": "2026-12-28"
       },
       {
         "dayNumber": 365,
-        "isCompleted": false,
+        "isCompleted": true,
         "reflectionCharles": null,
         "reflectionWelder": null,
-        "difficulty": null,
-        "completedAt": null
+        "difficulty": "facil",
+        "completedAt": "2026-12-28"
       },
       {
         "dayNumber": 366,
-        "isCompleted": false,
-        "reflectionCharles": null,
+        "isCompleted": true,
+        "reflectionCharles": "Eu também começaria dizendo que, que a primeira pessoa que eu sou grato por essa... Até tipo Anitta falando, mas eu sou grato ao meu esforço, à pessoa que eu me tornei, à pessoa que eu escolhi ser também.\n\nA gente sempre fala isso, né? Que, se eu venci, foi por causa de você e vice-versa, igual você falou. Mas, primeiramente, eu mesmo e, depois, você. Sozinho, você no seu mundo, eu no meu mundo, porque a gente sabe o impacto e a força que a gente tem, tinha e tem um na vida do outro. Eu poderia ter jogado fora todo o seu esforço em algum dia, por exemplo, um dia X, dia 100, o dia 200, do dia 51, se eu não tivesse escolhido isso também.\n\nEntão, eu sou muito grato a essa versão, àquele Charles, que eu consigo separar essa versão minha daquele Charles lá do dia 24 de dezembro do ano passado, que a gente, que a gente decidiu prometer e que aquele Charles fez esse compromisso com você, com ele mesmo, com você, pra que a gente levasse essa jornada a sério, talvez como se fosse a última. E talvez seria a última, a gente não sabe, né? Mas eu sinto isso.\n\nEntão, sou muito grato àquele Charles que se comprometeu, que não brincou com isso, mas que não ficou te provocando, que não ficou se provocando, que todas as vezes que esse assunto vinha à tona, levava esse assunto com a seriedade que ele deveria ser levado. Agradeço todas as vezes que ele segurou vontades, que ele segurou o choro, que segurou momentos que passava pela cabeça, mesmo que não tenha sido tão difícil quanto as outras jornadas, as outras tentativas.\n\nMas, igual você falou, não é fácil. Tem, tinha, tinha, teve dias e dias. A maioria foi tranquilo, porque a gente criou isso, foi. Mas teve um dia ou outro que bateu mais forte e a gente, mesmo assim, escolheu ser forte. Então, agradeço aquele ch...\n\nE também é você, com certeza, né? Que embarcou nessa. Sozinho, não ia conseguir. É um barco que tinha um remo de um lado e tinha o seu remo do outro, que, se eu tivesse só remando sozinho, ele ia ficar rodando, né? Então, eu precisava de você. Não tinha como a gente vencer, ter vencido um ano, que, pra mim, esse marco gigantesco, sem um ter o outro. Não, não tinha como.\n\nRealmente, eu enxergo um barco, uma canoa, que um remando só, só vai ficar rodando em círculos, que era o que a gente tava vivendo antes dessa, dessa jornada específica. Porque, quando eu tentava e eu conseguia, você remava contra. E quando eu, quando você tava conseguindo, eu remava contra. E, realmente, eu consigo afirmar, 100 por cento de certeza, que não tinha como a gente ter vencido separados, né?\n\nEntão, eu sou grato aos dois, né? Do, dessa versão do Elde lá do passado, de um ano atrás, que decidiu, da minha versão também.\n\nE eu não consigo realmente esquecer esse caminho, porque foi uma coisa muito grande na minha vida, seja de forma negativa, porque a gente sabe o tanto que foi difícil, tanto que, que aquilo ali praticamente tava matando a gente, literalmente matando a gente, mas também a grandeza da força de ter saído daquilo.\n\nEu tenho muito orgulho dessa história. Era pra eu ter vergonha de ter passado o que eu passei, mas eu, hoje, quando eu falei esse assunto, eu sinto muita felicidade no coração, muita, muita admiração pela nossa história. Porque eu não consigo ver só como duas pessoas burras que perderam dinheiro e eram viciadas. Eu consigo ver, hoje, uma versão muito mais forte, resiliente, que consegue o que quiser, que pode conseguir o que quiser e que, e que tá vencendo isso dia após dia.\n\nEu sei que é uma luta que é eterna, né? Mas eu costumo também falar pra Milena que, no começo, eu sentia que eu tava numa batalha, assim, forte, uma guerra muito forte. E que a gente venceu essa guerra e que agora tem paz, um reino, mas que a gente não pode bobear. Mas eu, mas eu sei que tem diferença. A gente não precisa ficar guerreando o tempo inteiro, mandando exército o tempo inteiro, morrendo pessoas, bolando estratégias. A gente tá nessa fase de colher uma guerra vencida.\n\nE eu falo isso pra não ter esse peso de que a gente vai ficar o resto da vida tendo que pensar e ter medo: “E meu, meu Deus, eu tenho um demônio que anda do meu lado, eu preciso controlar ele”. Não acho que a gente tá nisso mais, mas também não acho que a gente tem que abrir as portas de novo pra isso.\n\nEntão, eu consigo ver essa, ver mais com leveza. Saber que hoje eu tenho o poder da escolha. Hoje, você, eu tenho o poder da escolha.\n\nHoje, a gente escolheu recuperar nosso dinheiro de forma, de forma lícita, com muita paciência. E hoje a gente tá mais que provado que, se a gente realmente, a gente, igual você falou também, né? Se a gente quisesse recuperar o nosso dinheiro, né? Com a frase de: “Ah, dinheiro a gente recupera, o resto, o resto não, né? Dinheiro a gente dá conta”. Tá aí a prova de que a gente dá conta, né?\n\nEm um ano, o tanto que sua vida mudou, tanto que a minha vida mudou. A gente tá em outro patamar financeiramente. Eu acho que a gente tá, diria que até melhor do que antes, porque antes cê tinha o dinheiro que cê tem, mas cê não tinha as coisas em andamento e as coisas que você pode ter. E eu, da mesma forma.\n\nEntão, hoje, eu vejo que tem muito mais frutos vindo por aí do que antes. Consigo enxergar essa diferença grande. Então, como que eu vou reclamar e não agradecer, né? E também como é que eu não vou ver esse caminho como algo glorioso mesmo?\n\nEu vejo isso como um combustível pra que eu me tornasse a versão forte que eu estou hoje. Eu acredito que eu estou muito mais forte hoje. Pra me derrubar é muito mais difícil. Pra me deixar uma pessoa depressiva, triste e fraca, como eu achava que eu era, que as pessoas pudessem montar em mim, eu não consigo mais. Eu acho que é a sua versão também.\n\nVocê se penaliza muito porque ainda tem, tem coisas no passado do jogo que ainda reverberam na sua vida, mas acho que você tem que olhar também pro que você fez esse ano e esquecer os erros do passado. Não no sentido de fingir que eles não existem, mas saber que você não tomaria aquela decisão hoje, com a cabeça que você tem hoje.\n\nEntão, seja que a, que a gente use esse caminho pra ser mais justos e perdoar aquelas versões que estavam doentes, adoecidas. A Helena fala muito isso, né? A gente, a gente não tava normal, a gente tava doente. Então, é muito injusto pegar duas pessoas hoje, que eu posso dizer de boca cheia, duas pessoas saudáveis, e ficar comparando com a versão doente, doente pra caralho, que a gente tava da, da época.\n\nEntão, acho que a gente pode ser, ter uma visão muito mais carinhosa, lembrar desse caminho que a gente percorreu, não só do, da, das batalhas, mas também das vitórias, né? Não só das nossas derrotas, que a gente teve muitas derrotas, mas também a gente teve muitas vitórias e vem tendo, como um combustível pra, pra tudo na vida.\n\nPra entender que dinheiro não é tudo. Realmente, a gente tava adoecido mentalmente. Você vê tanto que a mente, uma mente doente vale, não vale nada, porque o dinheiro, pra uma mente doente, era 11 simples número numa tela.\n\nEntão, pra mim, realmente, a saúde hoje, ela tá muito acima de dinheiro, que eu realmente vi que, quando você não tá bem mentalmente, seu dinheiro, você pode fazer a maior burrice da sua vida com ele, igual o Fernando tá fazendo também. E que, se você também não tiver saúde física, você não consegue usufruir do que você conquistou, do que você vem conquistando.\n\nEntão, eu só consigo enxergar coisas boas hoje, mesmo vendo o tanto de coisa ruim que aconteceu. Consigo ver duas pessoas que não desistiram, duas pessoas que se uniram, mesmo que se uniram pra se destruir, não de forma intencional, mas também se uniu pra combater esse problema aqui dentro de casa.\n\nE agora a gente tá colhendo esses frutos, a gente vai continuar colhendo. E com a certeza de que antes a gente, eu não tinha essa certeza de que eu era capaz de tudo. Hoje, eu sei que eu sou capaz de tudo. Sou capaz de alcançar lugares inimagináveis, conquistar coisas que eu não imaginava que eu ia conquistar e ter essa versão aprimorada de mim mesmo, de uma pessoa que sabe do potencial, sabe dos valores, que não quero que ninguém mais me diminua, ninguém mais faça o que quiser comigo, nem com você.\n\nE eu consigo ver um horizonte gigantesco de possibilidades, de viagens, de, de dinheiro, né? A gente pode ganhar muito dinheiro também pra continuar conquistando as coisas, viajando, ajudando as pessoas que a gente gosta. Mas, principalmente, saber que a gente tem muita resiliência, que a gente passou pelo vale da morte, literalmente, e que a gente, juntos, a gente é mais forte, né? E nós somos mais fortes.\n\nE é uma coisa que, às vezes, a gente não tá enxergando. Eu não tava enxergando isso antes. Pra mim, dinheiro era uma coisa, tava sendo uma coisa banal, pra você também.\n\nE hoje você consegue ver, eu tenho certeza que você consegue ver o dinheiro que você tem guardado com muito mais valor do que você tinha antes, com muito mais respeito do que você tinha antes. E agora você tá conseguindo direcionar o seu dinheiro pra coisas que realmente têm valor, e não só em quantidade, mas no que, aqui, no que essas coisas representam e o que elas trazem de valor, de prazer, de conforto pra sua vida.\n\nEntão, eu não consigo, não quero esquecer esse caminho difícil, mas, principalmente, o caminho bonito que a gente percorreu até aqui. E a gente só vai continuar colhendo esses frutos, que eu tenho certeza que hoje a gente tem o poder de escolha. E a gente escolhe não, não, não ter a capacidade perdida de poder escolher as coisas, de saber que a gente, se um deslize, a gente pode colocar, plantar uma sementinha que pode minar esse poder de escolha que a gente tem hoje.\n\nEntão, eu acho que a gente tá muito mais protegido, com um exército muito mais forte. A gente sabe todo o caminho que a gente percorreu, todo o caminho que a gente tem, que tem que percorrer. E que só tem bons frutos.\n\nE a gente agora escolheu isso. A gente escolhe ter vida. A gente só tava tendo desgraças nessa casa, né? Ou a gente escolheu ter vida. E a gente vai mudar de casa, a gente vai viajar, continuar viajando, a gente vai continuar colhendo bons frutos e com a certeza de que, juntos, a gente é mais forte.\n\nÉ isso.",
         "reflectionWelder": null,
-        "difficulty": null,
-        "completedAt": null
+        "difficulty": "facil",
+        "completedAt": "2026-12-28"
       }
     ]
   }
